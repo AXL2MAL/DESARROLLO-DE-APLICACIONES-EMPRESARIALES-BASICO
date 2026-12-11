@@ -1,0 +1,5 @@
+Manifest-Version: 1.0
+Main-Class: pe.inventario.Inicio
+Class-Path: lib/compiler-0.9.14.jar lib/h2-2.3.232.jar lib/tomcat-
+ annotations-api-10.1.56.jar lib/tomcat-embed-core-10.1.56.jar
+
